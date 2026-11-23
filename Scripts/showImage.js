@@ -1,6 +1,6 @@
 const lightbox = document.querySelector("#lightbox");
-const lightboxImage = lightbox.querySelector("img");
-
+const lightboxImage = document.createElement("img");
+lightbox.append(lightboxImage);
 
 document.querySelectorAll(".project-image-link").forEach(link => {
     link.addEventListener("click", event =>

@@ -56,7 +56,7 @@ body::before
     opacity: 0;
     transition: 0.3s;
     pointer-events: none;
-    z-index: 1;
+    z-index: -1;
 }
 
 body:hover::before
@@ -191,7 +191,7 @@ nav a:focus-visible
 
 .hero
 {
-    background: linear-gradient(to bottom, var(--hero-top),var(--bg));
+    background: linear-gradient(to bottom, var(--hero-top),var(--bg),transparent);
     padding: 140px 0 120px;
 }
 
@@ -816,14 +816,6 @@ nav a:focus-visible
     to
     {
         transform: translateX(0);
-    }
-}
-
-@media (prefers-reduced-motion: reduce)
-{
-    .carousel-track
-    {
-        animation: none;
     }
 }
 
