@@ -34,7 +34,6 @@
 *::before,
 *::after
 {
-    border: 1px solid red;
     box-sizing: border-box;
 }
 
@@ -52,7 +51,7 @@ body::before
     content: "";
     position: fixed;
     inset: 0;
-    background: radial-gradient(400px circle at var(--x, 50%) var(--y, 50%), rgba(143, 212, 163, 0.15),transparent 70%);
+    background: radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgba(143, 212, 163, 0.3),transparent 70%);
     opacity: 0;
     transition: 0.3s;
     pointer-events: none;
@@ -126,9 +125,6 @@ img
     max-width: 100%;
     display: block;
 }
-
-
-
 
 
 nav
@@ -510,7 +506,7 @@ nav a:focus-visible
 .page-intro
 {
     padding: 96px 0 48px;
-    background: linear-gradient(to bottom, var(--hero-top),var(--bg));
+    background: linear-gradient(to bottom, var(--hero-top),var(--bg), transparent 70%);
 }
 
 .page-intro p 
@@ -811,7 +807,7 @@ nav a:focus-visible
 {
     from
     {
-        transform: translateX(-50%);
+        transform: translateX(-40%);
     }
     to
     {
